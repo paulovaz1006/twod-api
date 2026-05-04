@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bem-vindo!</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: #f4f7fa;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      }
+      .container {
+        max-width: 600px;
+        margin: 30px auto;
+        background: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        overflow: hidden;
+      }
+      .header {
+        background-color: #2563eb;
+        color: #ffffff;
+        text-align: center;
+        padding: 24px 16px;
+      }
+      .header h1 {
+        margin: 0;
+        font-size: 24px;
+      }
+      .content {
+        padding: 24px;
+        color: #333333;
+        line-height: 1.6;
+      }
+      .button {
+        display: inline-block;
+        margin-top: 20px;
+        background-color: #2563eb;
+        color: #ffffff !important;
+        text-decoration: none;
+        padding: 12px 24px;
+        border-radius: 8px;
+        font-weight: 600;
+      }
+      .footer {
+        text-align: center;
+        font-size: 13px;
+        color: #999999;
+        padding: 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>Cadastre-se na TwoD 🎉</h1>
+      </div>
+      <div class="content">
+        <p>Olá gestor, <strong>{{name}}</strong>!</p>
+        <p>Link para se cadastrar no painel  da TwoD.</p>
+        <a
+          href="https://twod-painel.onrender.com/register?token={{token}}"
+          style="
+            display: inline-block;
+            margin-top: 20px;
+            background-color: #2563eb;
+            color: #ffffff !important;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+          "
+          target="_blank"
+        >
+          Clique aqui para se cadastrar
+        </a>
+      </div>
+    </div>
+  </body>
+</html>
